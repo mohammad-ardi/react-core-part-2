@@ -2,6 +2,7 @@ import { use, useState } from "react";
 import Meal from "../Meal/Meal";
 import './Meals.css';
 import Cart from "../Cart/Cart";
+  import { ToastContainer, toast } from 'react-toastify';
 
 const Meals = ({ foodResData }) => {
     const [cart, setCart] = useState([]);
@@ -10,6 +11,7 @@ const Meals = ({ foodResData }) => {
     }
     const handleOrder=()=>{
         setCart([]);
+        toast.success("Order Confirmed!");
     }
 
     const data = use(foodResData);
@@ -29,6 +31,7 @@ const Meals = ({ foodResData }) => {
             <div>
             <Cart cart={cart}></Cart>
             <button onClick={handleOrder}>Order</button>
+            <ToastContainer />
             </div>
         </div>
     );
