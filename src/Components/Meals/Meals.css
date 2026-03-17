@@ -2,7 +2,7 @@
     margin-top: 20px;
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    width: 70%;
+    width: 90%;
 }
 .parent{
     display: flex;
