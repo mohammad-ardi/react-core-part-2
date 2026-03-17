@@ -1,0 +1,10 @@
+.card-parent{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    width: 70%;
+}
+.parent{
+    display: flex;
+    gap: 20px;
+}
