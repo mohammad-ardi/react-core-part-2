@@ -11,7 +11,7 @@ const Meals = ({ foodResData }) => {
     }
     const handleOrder=()=>{
         setCart([]);
-        toast.success("Order Confirmed!");
+        toast.success("Order Confirmed!!!");
     }
 
     const data = use(foodResData);
